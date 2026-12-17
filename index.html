@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Andijon 2-sonli bolalar musiqa va san'at maktabi — musiqa va ijod maskani.">
+<title>2-sonli Bolalar musiqa va san'at maktabi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">
+    <span class="logo-symbol">♫</span>
+    <span>2-SONLI <small>BOLALAR MUSIQA VA SAN'AT MAKTABI</small></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a href="#home">Bosh sahifa</a>
+    <a href="#about">Maktab haqida</a>
+    <a href="#directions">Yo'nalishlar</a>
+    <a href="#teachers">Ustozlar</a>
+    <a href="#activities">Faoliyat</a>
+    <a href="#gallery">Galereya</a>
+    <a href="#admission">Qabul</a>
+    <a href="#contact" class="nav-button">Aloqa ↗</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <span class="eyebrow">ANDIJON SHAHRI · ESKI SHAHAR</span>
+    <div class="hero-line"></div>
+    <h1>San'at bilan<br>yuksalgan <em>kelajak.</em></h1>
+    <p>Yosh iste'dodlar, buyuk orzular va go'zal san'at olami. Har bir bolaning qalbida yashiringan iste'dodni birgalikda kashf etamiz.</p>
+    <div class="hero-actions">
+      <a href="#directions" class="btn gold-btn">Yo'nalishlarni ko'rish <span>↗</span></a>
+      <a href="#about" class="btn outline-btn">Maktab haqida</a>
+    </div>
+    <div class="hero-caption">MUSIQA · SAN'AT · IJOD · ILHOM</div>
+  </div>
+  <div class="hero-footer">
+    <span>ISTE'DODLAR MASKANI</span>
+    <span>IJOD BILAN KELAJAK SARI ↓</span>
+  </div>
+</section>
+
+<section class="stats">
+  <div><strong>12</strong><span>Yo'nalishlar</span></div>
+  <div><strong>08</strong><span>Ustozlar profili</span></div>
+  <div><strong>∞</strong><span>Ijodiy imkoniyatlar</span></div>
+  <div><strong>01</strong><span>Buyuk maqsad</span></div>
+</section>
+
+<section class="section about" id="about">
+  <div class="section-title">
+    <span class="eyebrow">BIZ HAQIMIZDA</span>
+    <h2>San'at — qalblarni <em>birlashtiruvchi kuch</em></h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-photo">
+      <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=1100&q=85" alt="Musiqachilar konsert ijrosida" loading="lazy">
+      <div class="photo-tag">Ijod — bizning qadriyatimiz</div>
+    </div>
+    <div class="about-copy">
+      <span class="gold-line"></span>
+      <h3>Har bir iste'dod e'tiborga loyiq</h3>
+      <p>Andijon shahri Eski shahar hududidagi 2-sonli bolalar musiqa va san'at maktabi yosh avlodning musiqiy va ijodiy qobiliyatlarini rivojlantirishga yo'naltirilgan ta'lim maskanidir.</p>
+      <p>O'quvchilar bu yerda milliy cholg'ular, fortepiano, xonandalik, raqs, aktyorlik va tasviriy san'at sirlarini o'rganish imkoniyatiga ega.</p>
+      <div class="values">
+        <div><span>✦</span><b>Ijodkorlik</b><small>Yangi g'oyalar</small></div>
+        <div><span>✦</span><b>Mahorat</b><small>Bilim va amaliyot</small></div>
+        <div><span>✦</span><b>Ilhom</b><small>Yuksak maqsadlar</small></div>
+      </div>
+      <a href="#directions" class="text-link">Yo'nalishlarni ko'rish ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section directions" id="directions">
+  <div class="section-title centered">
+    <span class="eyebrow">TA'LIM DASTURLARI</span>
+    <h2>Bizning <em>yo'nalishlarimiz</em></h2>
+    <p>Qiziqishingizga mos san'at yo'nalishini tanlang va iste'dodingizni rivojlantiring.</p>
+  </div>
+
+  <div class="filter-bar">
+    <button class="filter active" data-filter="all">Barchasi</button>
+    <button class="filter" data-filter="music">Musiqa</button>
+    <button class="filter" data-filter="vocal">Xonandalik</button>
+    <button class="filter" data-filter="stage">Sahna</button>
+    <button class="filter" data-filter="art">Tasviriy san'at</button>
+  </div>
+
+  <div class="direction-grid">
+
+    <article class="direction-card" data-category="music">
+      <div class="direction-image">
+        <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=850&q=85" alt="Konsert fortepianosi" loading="lazy">
+        <span class="number">01</span>
+      </div>
+      <div class="direction-info"><span>MUSIQA</span><h3>Fortepiano</h3><p>Fortepiano ijrosi, nota savodi va musiqiy tafakkur.</p></div>
+    </article>
+
+    <article class="direction-card" data-category="music">
+      <div class="direction-image">
+        <img src="https://uzreport.news/fotobank/image/b50eb226fe244eeccfdbe5d2b4ac663c.jpeg" alt="O'zbek milliy dutor cholg'usini chalayotgan sozanda" loading="lazy">
+        <span class="number">02</span>
+      </div>
+      <div class="direction-info"><span>MILLIY CHOLG'U</span><h3>Dutor</h3><p>Milliy dutor ijrochiligi, xalq kuylari va an'anaviy musiqa.</p></div>
+    </article>
+
+    <article class="direction-card" data-category="music">
+      <div class="direction-image">
+        <img src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?auto=format&fit=crop&w=850&q=85" alt="Musiqa cholg'ulari" loading="lazy">
+        <span class="number">03</span>
+      </div>
+      <div class="direction-info"><span>MUSIQA</span><h3>Damli va zarbli cholg'ular</h3><p>Nafas, ritm va cholg'u ijrochiligi ko'nikmalari.</p></div>
+    </article>
+
+    <article class="direction-card" data-category="music">
+      <div class="direction-image">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=850&q=85" alt="Sahnadagi musiqiy ijro" loading="lazy">
+        <span class="number">04</span>
+      </div>
+      <div class="direction-info"><span>MUSIQA</span><h3>Estrada cholg'u ijrochiligi</h3><p>Zamonaviy cholg'ular va estrada musiqasi ijrosi.</p></div>
+    </article>
+
+    <article class="direction-card" data-category="music">
+      <div class="direction-image">
+        <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=850&q=85" alt="Musiqiy ansambl" loading="lazy">
+        <span class="number">05</span>
+      </div>
+      <div class="direction-info"><span>MILLIY MUSIQA</span><h3>Xalq va an'anaviy cholg'ular</h3><p>Milliy kuylar va xalq musiqasi ijrochiligi.</p></div>
+    </article>
+
+    <article class="direction-card" data-category="vocal">
+      <div class="direction-image">
+        <img src="https://www.operasofia.bg/uploads/images/2024/12/31253.png?_=1733751929" alt="Opera sahnasida akademik xonanda ijrosi" loading="lazy">
+        <span class="number">06</span>
+      </div>
+      <div class="direction-info"><span>XONANDALIK</span><h3>Akademik xonandalik</h3><p>Klassik vokal, nafas texnikasi va professional kuylash.</p></div>
+    </article>
+
+    <article class="direction-card" data-category="vocal">
+      <div class="direction-image">
+        <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=850&q=85" alt="An'anaviy musiqa ijrochilari" loading="lazy">
+        <span class="number">07</span>
+      </div>
+      <div class="direction-info"><span>XONANDALIK</span><h3>An'anaviy xonandalik</h3><p>Mumtoz qo'shiqlar va milliy ijrochilik an'analari.</p></div>
+    </article>
+
+    <article class="direction-card" data-category="vocal">
+      <div class="direction-image">
+        <img src="https://images.ctfassets.net/o65uf8qogksw/6CUtK0KIfBhunSdJN3NOKL/76818f77420ad4d1bfe43efe6a2f2726/musica-y-mujeres-empoderadas-interior3.jpg" alt="Mikrofon bilan estrada sahnasida kuylayotgan xonanda" loading="lazy">
+        <span class="number">08</span>
+      </div>
+      <div class="direction-info"><span>XONANDALIK</span><h3>Estrada xonandaligi</h3><p>Mikrofon bilan ishlash, zamonaviy qo'shiq va sahna madaniyati.</p></div>
+    </article>
+
+    <article class="direction-card" data-category="stage">
+      <div class="direction-image">
+        <img src="https://cdn1.img.sputniknews.uz/img/07e6/06/09/25175788_0%3A59%3A1125%3A692_1280x0_80_0_0_e815a5c9de60c3da046f0502d63a63f3.jpg" alt="Milliy liboslarda o'zbek raqsini ijro etayotgan qizlar" loading="lazy">
+        <span class="number">09</span>
+      </div>
+      <div class="direction-info"><span>SAHNA SAN'ATI</span><h3>Xoreografiya</h3><p>O'zbek milliy raqsi, zamonaviy raqs va sahna harakatlari.</p></div>
+    </article>
+
+    <article class="direction-card" data-category="stage">
+      <div class="direction-image">
+        <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=850&q=85" alt="Teatr sahnasidagi aktyorlar" loading="lazy">
+        <span class="number">10</span>
+      </div>
+      <div class="direction-info"><span>SAHNA SAN'ATI</span><h3>Aktyorlik san'ati</h3><p>Obraz yaratish, sahna nutqi va aktyorlik mahorati.</p></div>
+    </article>
+
+    <article class="direction-card" data-category="art">
+      <div class="direction-image">
+        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=850&q=85" alt="Rangtasvir ustida ishlayotgan rassom" loading="lazy">
+        <span class="number">11</span>
+      </div>
+      <div class="direction-info"><span>TASVIRIY SAN'AT</span><h3>Tasviriy san'at</h3><p>Rangtasvir, qalamtasvir va kompozitsiya asoslari.</p></div>
+    </article>
+
+    <article class="direction-card" data-category="art">
+      <div class="direction-image">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=850&q=85" alt="Ijodiy dizayn va chizmachilik" loading="lazy">
+        <span class="number">12</span>
+      </div>
+      <div class="direction-info"><span>TASVIRIY SAN'AT</span><h3>Dizayn</h3><p>Rang, shakl, bezak va ijodiy loyihalash asoslari.</p></div>
+    </article>
+
+  </div>
+  <p class="section-note">Yo'nalishlarning yakuniy ro'yxati maktabning tasdiqlangan o'quv rejasi bilan aniqlashtiriladi.</p>
+</section>
+
+<section class="section teachers" id="teachers">
+  <div class="section-title centered">
+    <span class="eyebrow">BIZNING JAMOA</span>
+    <h2>Bizning <em>ustozlarimiz</em></h2>
+    <p>Har bir iste'dod ortida mehribon va mahoratli ustoz turadi.</p>
+  </div>
+
+  <div class="teacher-grid">
+    <article class="teacher-card"><div class="teacher-avatar">FK</div><span>USTOZ 01</span><h3>Feruza Karimovna</h3><p>Xoreografiya</p></article>
+    <article class="teacher-card"><div class="teacher-avatar">MS</div><span>USTOZ 02</span><h3>Soliyev Muhammad Shokir</h3><p>Aktyorlik san'ati</p></article>
+    <article class="teacher-card"><div class="teacher-avatar">03</div><span>USTOZ 03</span><h3>Ism-familiya kiritiladi</h3><p>Dutor</p></article>
+    <article class="teacher-card"><div class="teacher-avatar">04</div><span>USTOZ 04</span><h3>Ism-familiya kiritiladi</h3><p>Fortepiano</p></article>
+    <article class="teacher-card"><div class="teacher-avatar">05</div><span>USTOZ 05</span><h3>Ism-familiya kiritiladi</h3><p>Akademik xonandalik</p></article>
+    <article class="teacher-card"><div class="teacher-avatar">06</div><span>USTOZ 06</span><h3>Ism-familiya kiritiladi</h3><p>Estrada xonandaligi</p></article>
+    <article class="teacher-card"><div class="teacher-avatar">07</div><span>USTOZ 07</span><h3>Ism-familiya kiritiladi</h3><p>Tasviriy san'at</p></article>
+    <article class="teacher-card"><div class="teacher-avatar">08</div><span>USTOZ 08</span><h3>Ism-familiya kiritiladi</h3><p>Damli va zarbli cholg'ular</p></article>
+  </div>
+  <div class="teacher-note">O'qituvchilarning rasmiy ism-familiyalari maktab ma'muriyati tomonidan tasdiqlangach kiritiladi.</div>
+</section>
+
+<section class="quote">
+  <div class="quote-mark">“</div>
+  <h2>San'at — inson qalbining<br><em>eng go'zal tilidir.</em></h2>
+  <p>BUGUNGI MEHNAT — ERTANGI ISTE'DOD</p>
+</section>
+
+<section class="section activities" id="activities">
+  <div class="section-title">
+    <span class="eyebrow">MAKTAB HAYOTI</span>
+    <h2>Ijodga boy <em>lahzalar</em></h2>
+    <p>Musiqa, raqs va san'at olamidagi unutilmas taassurotlar.</p>
+  </div>
+  <div class="activity-grid">
+    <article><img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=900&q=85" alt="Fortepiano ijrosi" loading="lazy"><div><span>01 · MUSIQA</span><h3>Musiqa mashg'ulotlari</h3></div></article>
+    <article><img src="https://www.caj.uz/uploads/cities/nMQ7c.webp" alt="O'zbek milliy raqsini ijro etayotgan qizlar" loading="lazy"><div><span>02 · RAQS</span><h3>Milliy raqs san'ati</h3></div></article>
+    <article><img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=85" alt="Rassomlik mashg'uloti" loading="lazy"><div><span>03 · IJOD</span><h3>Ijodiy mashg'ulotlar</h3></div></article>
+  </div>
+</section>
+
+<section class="section gallery" id="gallery">
+  <div class="section-title centered">
+    <span class="eyebrow">FOTO GALEREYA</span>
+    <h2>San'atdan <em>lavhalar</em></h2>
+    <p>San'at va ijod olamidan suratlar.</p>
+  </div>
+  <div class="gallery-grid">
+    <img src="https://uzreport.news/fotobank/image/b50eb226fe244eeccfdbe5d2b4ac663c.jpeg" alt="Dutor ijrochisi" loading="lazy">
+    <img src="https://www.operasofia.bg/uploads/images/2024/12/31253.png?_=1733751929" alt="Opera xonandasi" loading="lazy">
+    <img src="https://cdn1.img.sputniknews.uz/img/07e6/06/09/25175788_0%3A59%3A1125%3A692_1280x0_80_0_0_e815a5c9de60c3da046f0502d63a63f3.jpg" alt="O'zbek raqsi" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=85" alt="Rassomlik" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=800&q=85" alt="Fortepiano" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=85" alt="Teatr san'ati" loading="lazy">
+  </div>
+</section>
+
+<section class="admission" id="admission">
+  <div>
+    <span class="eyebrow">YANGI IMKONIYAT</span>
+    <h2>Farzandingiz iste'dodini<br><em>bugun kashf eting!</em></h2>
+    <p>O'zingizga mos yo'nalishni tanlang. Qabul tartibi va ta'lim haqida batafsil ma'lumot olish uchun biz bilan bog'laning.</p>
+    <a href="#contact" class="btn gold-btn">Murojaat qilish ↗</a>
+  </div>
+  <div class="admission-symbol">♫</div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="section-title centered">
+    <span class="eyebrow">BIZ BILAN BOG'LANING</span>
+    <h2>Sizni <em>kutamiz!</em></h2>
+    <p>Savolingiz yoki taklifingiz bormi? Bizga yozing.</p>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-details">
+      <div><span>⌖</span><section><b>Manzil</b><p>Andijon shahri, Eski shahar hududi, 2-sonli bolalar musiqa va san'at maktabi.</p></section></div>
+      <div><span>♫</span><section><b>Ta'lim yo'nalishlari</b><p>Musiqa, xonandalik, xoreografiya, aktyorlik va tasviriy san'at.</p></section></div>
+      <div><span>✉</span><section><b>Murojaat</b><p>Ma'muriyat bilan bog'lanish uchun quyidagi shakldan foydalaning.</p></section></div>
+    </div>
+
+    <form id="contactForm">
+      <label for="name">Ismingiz</label>
+      <input id="name" type="text" placeholder="Ismingizni kiriting" required>
+
+      <label for="phone">Telefon raqamingiz</label>
+      <input id="phone" type="tel" placeholder="+998 90 123 45 67" required>
+
+      <label for="interest">Yo'nalishni tanlang</label>
+      <select id="interest" required>
+        <option value="">Yo'nalishni tanlang</option>
+        <option>Fortepiano</option>
+        <option>Dutor</option>
+        <option>Damli va zarbli cholg'ular</option>
+        <option>Estrada cholg'u ijrochiligi</option>
+        <option>Xalq va an'anaviy cholg'ular</option>
+        <option>Akademik xonandalik</option>
+        <option>An'anaviy xonandalik</option>
+        <option>Estrada xonandaligi</option>
+        <option>Xoreografiya</option>
+        <option>Aktyorlik san'ati</option>
+        <option>Tasviriy san'at</option>
+        <option>Dizayn</option>
+      </select>
+
+      <label for="message">Xabaringiz</label>
+      <textarea id="message" rows="4" placeholder="Xabaringizni yozing..."></textarea>
+      <button type="submit" class="btn dark-btn">Murojaatni yuborish ↗</button>
+      <p id="formMessage" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <a href="#home" class="logo footer-logo">
+    <span class="logo-symbol">♫</span>
+    <span>2-SONLI<small>BOLALAR MUSIQA VA SAN'AT MAKTABI</small></span>
+  </a>
+  <p>San'at bilan yuksalgan kelajak!</p>
+  <div class="footer-links">
+    <a href="#home">Bosh sahifa</a>
+    <a href="#directions">Yo'nalishlar</a>
+    <a href="#teachers">Ustozlar</a>
+    <a href="#contact">Aloqa</a>
+  </div>
+  <small>© <span id="year"></span> 2-sonli bolalar musiqa va san'at maktabi.</small>
+</footer>
+
+<button id="topBtn" aria-label="Yuqoriga qaytish">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
